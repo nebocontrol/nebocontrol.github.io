@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nebo Control: бот для игры «Небоскрёбы»</title>
-<meta name="description" content="Программа для nebo.mobi: возит лифт, собирает выручку, закупает товар, выполняет задания и забирает награды. Windows и Android.">
+<title>Nebo Control: бот для игры «Небоскрёбы» nebo.mobi, скачать для Windows и Android</title>
+<meta name="description" content="Скачать бота для «Небоскрёбов» (nebo.mobi): сам возит лифт, собирает выручку, закупает товар, выполняет задания и забирает награды. Windows 7, 10, 11 и Android.">
 <meta name="theme-color" content="#0b1638">
 <link rel="canonical" href="https://nebocontrol.github.io/">
 <meta property="og:type" content="website">
@@ -15,6 +15,8 @@
 <script>window.EVENT=2027;</script>
 <!-- СЧЁТЧИК СКАЧИВАНИЙ: 1 = показывать, 0 = спрятать. Числа настоящие, с GitHub -->
 <script>window.COUNTER=1;</script>
+<meta property="og:url" content="https://nebocontrol.github.io/"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "Nebo Control", "alternateName": ["Небо Контрол", "NeboControl"], "url": "https://nebocontrol.github.io/"}, {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Nebo Control", "alternateName": "Небо Контрол", "description": "Скачать бота для «Небоскрёбов» (nebo.mobi): сам возит лифт, собирает выручку, закупает товар, выполняет задания и забирает награды. Windows 7, 10, 11 и Android.", "url": "https://nebocontrol.github.io/", "applicationCategory": "GameApplication", "operatingSystem": "Windows 7, Windows 10, Windows 11, Android 5+", "inLanguage": "ru", "image": "https://nebocontrol.github.io/i/og.jpg", "screenshot": "https://nebocontrol.github.io/i/sakura.webp", "sameAs": ["https://www.youtube.com/@NeboControl", "https://t.me/NeboControl", "https://vk.ru/club168423661"]}]</script>
 <link rel="icon" href="i/icon.png"><link rel="apple-touch-icon" href="i/icon.png">
 <link rel="preload" href="f/dc.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -246,7 +248,7 @@ h1 span{display:inline-block;white-space:nowrap}
  <canvas id="sky" aria-hidden="true"></canvas>
  <div class="wrap">
   <div class="top"><img src="i/logo.webp" alt="" width="52" height="52"><b>Nebo Control</b>
-   <nav><a href="#work">Что умеет</a><a href="#hide">Скрыть ники</a><a href="#themes">Темы</a><a href="#get">Скачать</a><a href="#lobby">Контакты</a></nav></div>
+   <nav><a href="#video">Видео</a><a href="#work">Что умеет</a><a href="#hide">Скрыть ники</a><a href="#themes">Темы</a><a href="#get">Скачать</a><a href="#lobby">Контакты</a></nav></div>
   <div class="hero">
    <h1>Башня работает, пока вы заняты</h1>
    <div class="hero-text">
@@ -274,6 +276,20 @@ h1 span{display:inline-block;white-space:nowrap}
  <p class="year" data-year aria-hidden="true">2027</p>
 </div></section>
 
+<!--ВИДЕО--><style>.screen{margin-top:36px;aspect-ratio:16/9;background:#050a1c;border-radius:8px;overflow:hidden;box-shadow:0 24px 70px rgba(4,9,30,.55)}.screen iframe,.screen video{display:block;width:100%;height:100%;border:0}
+.under{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:18px;align-items:center}.under button{font:inherit;font-weight:650;min-height:46px;padding:8px 20px;border:2px solid var(--lamp);border-radius:6px;background:transparent;color:inherit;cursor:pointer}.under button:hover{background:rgba(255,197,89,.18)}.jump{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:22px;padding:0;list-style:none}.jump time{color:var(--lamp);margin-right:8px;font-variant-numeric:tabular-nums}.jump a{display:inline-block;padding:6px 0}</style>
+<section class="floor" id="video" data-floor="5"><div class="wrap">
+ <h2>Посмотрите, как всё настроить</h2>
+ <p class="lead">Полная инструкция на 13 минут: от скачивания до баз и таймера. Нажмите на главу, чтобы сразу перейти к ней.</p>
+ <div class="screen" id="screen"><iframe src="https://www.youtube.com/embed/QJhS4K5QZDE?rel=0&hl=ru" title="Видеоинструкция Nebo Control" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+ <div class="under"><button type="button" id="own">Не открывается? Смотреть здесь</button><a href="video/">Все главы с описанием</a></div>
+ <ul class="jump"><li><a href="video/?t=17" data-s="17"><time>0:17</time>Где скачать</a></li><li><a href="video/?t=52" data-s="52"><time>0:52</time>Привязка Телеграма</a></li><li><a href="video/?t=130" data-s="130"><time>2:10</time>Каждая функция по порядку</a></li><li><a href="video/?t=481" data-s="481"><time>8:01</time>Базы аккаунтов</a></li><li><a href="video/?t=532" data-s="532"><time>8:52</time>Кому что ставить</a></li><li><a href="video/?t=672" data-s="672"><time>11:12</time>Темы оформления</a></li></ul>
+</div></section>
+<script>(function(){var s=document.getElementById('screen'),b=document.getElementById('own'),mine=0,at=+(new URLSearchParams(location.search).get('t'))||0;
+function own(t){if(!mine){mine=1;s.innerHTML='<video controls playsinline preload="metadata" poster="i/video.jpg" src="video/nebo-control.mp4"></video>';b.hidden=true}var v=s.firstChild;function go(){v.currentTime=t;v.play().catch(function(){})}v.readyState?go():v.addEventListener('loadedmetadata',go,{once:true})}
+function go(t){mine?own(t):s.firstChild.src='https://www.youtube.com/embed/QJhS4K5QZDE?rel=0&hl=ru&autoplay=1&start='+t}
+b.onclick=function(){own(at)};document.querySelectorAll('[data-s]').forEach(function(a){a.onclick=function(e){e.preventDefault();at=+a.dataset.s;go(at);s.scrollIntoView({block:'center'})}});
+if(at)s.firstChild.src='https://www.youtube.com/embed/QJhS4K5QZDE?rel=0&hl=ru&start='+at})()</script><!--/ВИДЕО-->
 <section class="floor lit" id="work" data-floor="6"><div class="wrap">
  <h2>Включите этажи, остальное сделает бот</h2>
  <p class="lead">Так же и в программе: что отметили галочкой, то бот и делает, остальное не трогает. Нажимайте на этажи.</p>
@@ -346,7 +362,7 @@ h1 span{display:inline-block;white-space:nowrap}
 <footer class="lobby" id="lobby" data-floor="0"><div class="wrap">
  <h2>Заходите в гости</h2>
  <p class="lead">Новости, помощь и живое общение игроков.</p>
- <div class="door"><a href="https://t.me/NeboControl">Канал в Telegram</a><a href="https://t.me/NeboControlChat">Чат в Telegram</a><a href="https://t.me/nebo_control_lic_bot">Бот для привязки</a><a href="https://vk.ru/club168423661">Группа ВКонтакте</a></div>
+ <div class="door"><a href="https://t.me/NeboControl">Канал в Telegram</a><a href="https://t.me/NeboControlChat">Чат в Telegram</a><a href="https://t.me/nebo_control_lic_bot">Бот для привязки</a><a href="https://vk.ru/club168423661">Группа ВКонтакте</a><a href="https://www.youtube.com/@NeboControl">Канал на YouTube</a></div>
  <p class="legal">Nebo Control это неофициальная программа. Она не связана с создателями игры «Небоскрёбы» и сайта nebo.mobi.</p>
 </div></footer>
 
